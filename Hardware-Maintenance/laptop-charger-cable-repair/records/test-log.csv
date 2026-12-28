@@ -1,0 +1,8 @@
+Test ID,Stage,Test,Instrument,Mode or range,Expected or reference,Observed result,Status,Evidence,Notes
+T-001,Initial repair,Continuity check,Digital multimeter,Continuity,Continuity through intended path,Continuity reported as confirmed,Reported pass,No dedicated continuity photo,Continuity does not verify correct terminal assignment
+T-002,Before correction,DC output voltage,Digital multimeter,DC voltage 20 V range noted,19.5 V nominal,19.66 V,Photographed,images/evidence/evidence-05-initial-voltage-reading-19-66v-a.jpg,Measurement conditions and probe points not fully recorded
+T-003,After correction,DC output voltage,Digital multimeter,Not fully documented,19.5 V nominal,19.59 V,Author-reported,Not supplied,Measurement not photographed
+T-004,After correction,DC output voltage,Digital multimeter,Not fully documented,19.5 V nominal,19.60 V,Author-reported,Not supplied,Measurement not photographed
+T-005,Initial functional test,Laptop power/charging test,Repaired adapter,Functional test,Power laptop,Did not initially power laptop,Failed,Author-reported,Positive and ID/signal connections were mixed up
+T-006,After correction,Laptop startup test,Dell laptop,Functional test,Power laptop,Laptop powered successfully,Passed,images/evidence/evidence-08-laptop-startup.jpg,After conductor correction
+T-007,After correction,Laptop charging progression,Dell laptop,Operating system battery status,Charging,"7%, 21% and 97% screenshots supplied; 100% reported",Passed (reported),images/evidence/evidence-02-charging-at-21-percent.jpg; images/evidence/evidence-03-charging-at-7-percent.jpg; images/evidence/evidence-04-charging-at-97-percent.jpg,100% completion not photographed
