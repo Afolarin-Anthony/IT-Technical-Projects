@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Citation metadata for the Laptop Charger Cable Repair and Electrical Troubleshooting technical case study."
+title: "Laptop Charger Cable Repair and Electrical Troubleshooting"
+authors:
+  - name: "Afolarin James Anthony"
+date-released: 2026-12-26
+version: "1.0.0"
+type: dataset
+abstract: >-
+  A practical technical case study documenting a laptop adapter cable repair,
+  conductor-identification error, corrective action, electrical observations,
+  functional laptop test, evidence limitations, and lessons learned. The
+  written documentation was prepared with substantial AI-assisted drafting
+  and editorial support.

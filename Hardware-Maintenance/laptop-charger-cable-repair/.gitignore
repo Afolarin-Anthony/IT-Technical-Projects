@@ -1,0 +1,16 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Editor/project files
+.vscode/
+.idea/
+*.swp
+
+# Temporary exports
+*.tmp
+*.bak
+~$*
+
+# Local drafts and private source files
+_private/
